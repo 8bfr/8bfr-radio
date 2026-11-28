@@ -7,7 +7,6 @@
 
   var audio = document.getElementById('player');
   var playBtn = document.getElementById('playBtn');
-  var playIcon = document.getElementById('playIcon');
   var coverEl = document.getElementById('cover');
   var titleEl = document.getElementById('trackTitle');
   var artistEl = document.getElementById('trackArtist');
@@ -125,7 +124,7 @@
       var nb = RadioClock.neighbours(pos, 3);
       renderList(nextEl, nb.next);
       renderList(prevEl, nb.prev);
-    } else if (started && !audio.paused) {
+    } else if (started) {
       // Drift check: if we are more than 4 seconds off the clock, reseek.
       if (Math.abs(audio.currentTime - pos.offset) > 4) {
         try { audio.currentTime = pos.offset; } catch (e) {}
@@ -151,26 +150,33 @@
     }
   }
 
+  // Truly live: there is no pause. One tap starts the sound (browsers
+  // require a tap before any audio can play), after that the button is
+  // mute / unmute only. The stream keeps playing while muted, so
+  // unmuting lands right back on the live moment.
   playBtn.addEventListener('click', function () {
     if (!started) {
       started = true;
       sync(true);
       audio.play().catch(function () {});
-      playIcon.textContent = 'II';
-      playBtn.setAttribute('aria-label', 'Pause');
-    } else if (audio.paused) {
-      sync(true); // rejoin live, do not resume where we paused
-      audio.play().catch(function () {});
-      playIcon.textContent = 'II';
-      playBtn.setAttribute('aria-label', 'Pause');
+      playBtn.textContent = 'MUTE';
+      playBtn.setAttribute('aria-label', 'Mute');
     } else {
-      audio.pause();
-      playIcon.textContent = '>';
-      playBtn.setAttribute('aria-label', 'Play');
+      audio.muted = !audio.muted;
+      playBtn.textContent = audio.muted ? 'UNMUTE' : 'MUTE';
+      playBtn.setAttribute('aria-label', audio.muted ? 'Unmute' : 'Mute');
+      playBtn.classList.toggle('muted', audio.muted);
     }
   });
 
   audio.addEventListener('ended', function () { sync(true); });
+  // If the phone itself interrupts the sound (a call, another app),
+  // pick the live stream back up on its own.
+  audio.addEventListener('pause', function () {
+    if (started) {
+      setTimeout(function () { if (started) audio.play().catch(function () {}); }, 1000);
+    }
+  });
   audio.addEventListener('error', function () {
     if (currentKey) banned[currentKey] = true;
     currentKey = null;
@@ -178,7 +184,7 @@
   });
   volEl.addEventListener('input', function () { audio.volume = parseFloat(volEl.value); });
   document.addEventListener('visibilitychange', function () {
-    if (!document.hidden && started && !audio.paused) sync(false);
+    if (!document.hidden && started) sync(false);
   });
 
   audio.volume = parseFloat(volEl.value);

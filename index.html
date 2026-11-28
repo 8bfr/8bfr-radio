@@ -42,11 +42,12 @@
   #timeLabel { color: #9d8fc7; font-size: 13px; margin-top: 6px; text-align: right; }
   .controls { display: flex; align-items: center; gap: 16px; margin-top: 14px; }
   #playBtn {
-    width: 74px; height: 74px; border-radius: 50%; border: none; cursor: pointer;
+    height: 64px; padding: 0 30px; border-radius: 999px; border: none; cursor: pointer;
     background: linear-gradient(145deg, #8a2be2, #5b1bb0); color: #fff;
-    font-size: 30px; font-weight: 900; flex: 0 0 auto;
+    font-size: 19px; font-weight: 900; letter-spacing: 1px; flex: 0 0 auto;
     box-shadow: 0 6px 22px rgba(138, 43, 226, 0.55);
   }
+  #playBtn.muted { background: #2a2145; color: #9d8fc7; box-shadow: none; }
   #playBtn:active { transform: scale(0.96); }
   .volWrap { flex: 1; }
   .volWrap label { font-size: 12px; color: #9d8fc7; letter-spacing: 1px; display: block; margin-bottom: 5px; }
@@ -87,13 +88,13 @@
     <div class="progress"><div id="progFill"></div></div>
     <div id="timeLabel">0:00 / 0:00</div>
     <div class="controls">
-      <button id="playBtn" aria-label="Play"><span id="playIcon">&gt;</span></button>
+      <button id="playBtn" aria-label="Listen live">LISTEN LIVE</button>
       <div class="volWrap">
         <label for="volume">VOLUME</label>
         <input id="volume" type="range" min="0" max="1" step="0.01" value="0.9">
       </div>
     </div>
-    <div class="hint">Tap play to listen live. Everybody hears the same song at the same time.</div>
+    <div class="hint">Tap LISTEN LIVE to hear it. It is truly live, so there is no pause - everybody hears the same song at the same time. Use MUTE any time you need it quiet.</div>
   </div>
 
   <a class="submitBtn" href="submit.html">SUBMIT YOUR MUSIC</a>
