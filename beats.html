@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8BFR Beats - Beats by Independent Beatmakers, 24/7</title>
+<meta name="description" content="8BFR Beats with DJ Vanessa. Original beats from independent beatmakers, playing 24/7. Free to listen, no sign up.">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #0a0a12; color: #f2f0fa;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh; display: flex; flex-direction: column; align-items: center;
+    padding: 20px 14px 40px;
+  }
+  header { text-align: center; margin-bottom: 16px; }
+  .brand { font-size: 44px; font-weight: 900; letter-spacing: 2px; line-height: 1; }
+  .brand .fr { color: #a35cff; }
+  .dj { color: #cdbcf5; font-size: 17px; margin-top: 6px; letter-spacing: 1px; }
+  .live {
+    display: inline-flex; align-items: center; gap: 7px; margin-top: 10px;
+    border: 1px solid #a35cff; border-radius: 999px; padding: 4px 12px;
+    font-size: 13px; letter-spacing: 2px; color: #e9e2ff;
+  }
+  .dot { width: 9px; height: 9px; border-radius: 50%; background: #ff3b30; animation: pulse 1.6s infinite; }
+  @keyframes pulse { 0% { opacity: 1; } 50% { opacity: 0.35; } 100% { opacity: 1; } }
+  .card {
+    width: 100%; max-width: 430px; background: #14101f; border: 1px solid #33235c;
+    border-radius: 18px; padding: 18px; box-shadow: 0 0 42px rgba(138, 43, 226, 0.25);
+  }
+  #cover {
+    width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 12px;
+    border: 2px solid #a35cff; background: #241640;
+  }
+  #trackTag { color: #a35cff; font-size: 12px; letter-spacing: 3px; margin-top: 14px; }
+  #trackTitle { font-size: 26px; font-weight: 800; margin-top: 4px; line-height: 1.15; }
+  #trackArtist { color: #cdbcf5; font-size: 17px; margin-top: 3px; }
+  .progress { height: 8px; background: #2a2145; border-radius: 99px; margin-top: 16px; overflow: hidden; }
+  #progFill { height: 100%; width: 0%; background: linear-gradient(90deg, #7b2ff7, #c77dff); }
+  #timeLabel { color: #9d8fc7; font-size: 13px; margin-top: 6px; text-align: right; }
+  .controls { display: flex; align-items: center; gap: 16px; margin-top: 14px; }
+  #playBtn {
+    width: 74px; height: 74px; border-radius: 50%; border: none; cursor: pointer;
+    background: linear-gradient(145deg, #8a2be2, #5b1bb0); color: #fff;
+    font-size: 30px; font-weight: 900; flex: 0 0 auto;
+    box-shadow: 0 6px 22px rgba(138, 43, 226, 0.55);
+  }
+  #playBtn:active { transform: scale(0.96); }
+  .volWrap { flex: 1; }
+  .volWrap label { font-size: 12px; color: #9d8fc7; letter-spacing: 1px; display: block; margin-bottom: 5px; }
+  #volume { width: 100%; accent-color: #a35cff; }
+  .hint { color: #9d8fc7; font-size: 13px; text-align: center; margin-top: 12px; }
+  .xlink {
+    display: block; width: 100%; max-width: 430px; margin-top: 16px; text-align: center;
+    color: #c77dff; text-decoration: none; font-size: 16px; font-weight: 700;
+    border: 1px solid #33235c; border-radius: 12px; padding: 13px 10px; background: #12101d;
+  }
+  .lists { width: 100%; max-width: 430px; margin-top: 20px; display: grid; gap: 18px; }
+  .lists h2 { font-size: 15px; letter-spacing: 2px; color: #cdbcf5; margin-bottom: 8px; }
+  .lists ul { list-style: none; }
+  .lists li {
+    display: flex; align-items: center; gap: 10px; padding: 7px 9px;
+    background: #12101d; border: 1px solid #241a45; border-radius: 10px; margin-bottom: 7px;
+    font-size: 14px;
+  }
+  .lists li img { width: 40px; height: 40px; border-radius: 6px; object-fit: cover; background: #241640; }
+  footer { max-width: 430px; text-align: center; color: #9d8fc7; font-size: 13px; line-height: 1.55; margin-top: 26px; }
+  footer .big { color: #e9e2ff; font-size: 15px; }
+  footer a { color: #c77dff; }
+</style>
+</head>
+<body>
+  <header>
+    <div class="brand">8B<span class="fr">FR</span> BEATS</div>
+    <div class="dj">with DJ VANESSA</div>
+    <div class="live"><span class="dot"></span> LIVE - ON AIR 24/7</div>
+  </header>
+
+  <div class="card">
+    <img id="cover" src="covers/station.jpg" alt="Now playing cover art">
+    <div id="trackTag">NOW PLAYING</div>
+    <div id="trackTitle">Loading the beats...</div>
+    <div id="trackArtist">8BFR Beats</div>
+    <div class="progress"><div id="progFill"></div></div>
+    <div id="timeLabel">0:00 / 0:00</div>
+    <div class="controls">
+      <button id="playBtn" aria-label="Play"><span id="playIcon">&gt;</span></button>
+      <div class="volWrap">
+        <label for="volume">VOLUME</label>
+        <input id="volume" type="range" min="0" max="1" step="0.01" value="0.9">
+      </div>
+    </div>
+    <div class="hint">Tap play to listen live. Everybody hears the same beat at the same time.</div>
+  </div>
+
+  <a class="xlink" href="index.html">Listen to the songs on 8BFR Radio</a>
+
+  <div class="lists">
+    <div>
+      <h2>UP NEXT</h2>
+      <ul id="upNext"></ul>
+    </div>
+    <div>
+      <h2>RECENTLY PLAYED</h2>
+      <ul id="recentlyPlayed"></ul>
+    </div>
+  </div>
+
+  <footer>
+    <p class="big">Original beats from independent beatmakers, all day and all night.</p>
+    <p>Free to listen. No sign up, no account, no cost.</p>
+    <p style="margin-top:10px;">Beatmaker? Join <a href="https://8bfr.com">8bfr.com</a> to get your beats on this page. Beats are checked the same way as songs - it has to be your own original beat, submitted with your permission.</p>
+    <p style="margin-top:10px;">Every beat on 8BFR Beats is played with the beatmaker's permission.</p>
+  </footer>
+
+  <audio id="player" preload="auto"></audio>
+  <script src="beats_playlist.js"></script>
+  <script src="clock.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
