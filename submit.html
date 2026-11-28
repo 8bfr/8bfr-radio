@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Submit Your Music - 8BFR Radio</title>
+<meta name="description" content="Independent artists: submit your clean, original songs to 8BFR Radio. Free. Every song is checked by DJ Vanessa before it plays.">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #0a0a12; color: #f2f0fa;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh; display: flex; flex-direction: column; align-items: center;
+    padding: 20px 14px 40px;
+  }
+  header { text-align: center; margin-bottom: 16px; }
+  .brand { font-size: 38px; font-weight: 900; letter-spacing: 2px; line-height: 1; }
+  .brand .fr { color: #a35cff; }
+  .dj { color: #cdbcf5; font-size: 16px; margin-top: 6px; letter-spacing: 1px; }
+  .card {
+    width: 100%; max-width: 430px; background: #14101f; border: 1px solid #33235c;
+    border-radius: 18px; padding: 18px; box-shadow: 0 0 42px rgba(138, 43, 226, 0.25);
+  }
+  h1 { font-size: 22px; margin-bottom: 10px; }
+  .rules { font-size: 14px; line-height: 1.6; color: #d9d2f5; margin-bottom: 6px; }
+  .rules li { margin-left: 18px; margin-bottom: 5px; }
+  .how { font-size: 13px; line-height: 1.6; color: #9d8fc7; margin: 12px 0 4px; }
+  label { display: block; font-size: 13px; letter-spacing: 1px; color: #cdbcf5; margin: 14px 0 5px; }
+  input[type="text"], input[type="url"] {
+    width: 100%; padding: 11px; border-radius: 9px; border: 1px solid #33235c;
+    background: #0e0b18; color: #fff; font-size: 15px;
+  }
+  .check { display: flex; gap: 9px; align-items: flex-start; margin-top: 16px; font-size: 13px; line-height: 1.5; color: #d9d2f5; }
+  .check input { margin-top: 3px; width: 17px; height: 17px; accent-color: #a35cff; }
+  button {
+    width: 100%; margin-top: 18px; padding: 14px; border: none; border-radius: 11px; cursor: pointer;
+    background: linear-gradient(145deg, #8a2be2, #5b1bb0); color: #fff;
+    font-size: 17px; font-weight: 900; letter-spacing: 1px;
+  }
+  .sent {
+    display: none; background: #1d3a1d; border: 1px solid #3f7a3f; color: #dff5df;
+    border-radius: 11px; padding: 13px; font-size: 14px; line-height: 1.55; margin-bottom: 14px;
+  }
+  .back { margin-top: 18px; font-size: 14px; }
+  .back a { color: #c77dff; }
+  footer { max-width: 430px; text-align: center; color: #9d8fc7; font-size: 13px; line-height: 1.55; margin-top: 22px; }
+</style>
+</head>
+<body>
+  <header>
+    <div class="brand">8B<span class="fr">FR</span> RADIO</div>
+    <div class="dj">with DJ VANESSA</div>
+  </header>
+
+  <div class="card">
+    <div class="sent" id="sentBox">
+      Got it - your song is in line to be checked. DJ Vanessa checks every
+      submission. If it passes, it goes into the radio rotation and plays
+      for everybody, free. Watch your 8bfr.com messages for the word.
+    </div>
+
+    <h1>Submit your music</h1>
+    <ul class="rules">
+      <li>Your song must be <b>your own original</b>. No covers, no one else's song.</li>
+      <li>It must be <b>clean</b> - no swear words. A clean radio edit is fine.</li>
+      <li>It must already be <b>released under your name</b> on your artist page (Spotify, Apple Music, YouTube, or similar).</li>
+      <li>You must be a member of <b>8bfr.com</b> (free to join).</li>
+    </ul>
+    <p class="how">
+      How checking works: DJ Vanessa checks the name written inside your
+      file, checks that the song is out under your name on your artist
+      page, checks the file matches your release, and listens for clean
+      words. Pass all four and your song joins the rotation.
+    </p>
+
+    <form action="https://formsubmit.co/records.8bfr.music.network@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="8BFR Radio - new song submission">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="https://8bfr.github.io/8bfr-radio/submit.html?sent=1">
+      <input type="text" name="_honey" style="display:none">
+
+      <label for="artist">ARTIST NAME</label>
+      <input type="text" id="artist" name="Artist name" required>
+
+      <label for="username">YOUR 8BFR.COM USERNAME</label>
+      <input type="text" id="username" name="8bfr.com username" required>
+
+      <label for="artistpage">YOUR ARTIST PAGE LINK (SPOTIFY, APPLE, YOUTUBE...)</label>
+      <input type="url" id="artistpage" name="Artist page link" placeholder="https://" required>
+
+      <label for="title">SONG TITLE</label>
+      <input type="text" id="title" name="Song title" required>
+
+      <label for="songlink">SONG FILE LINK (MP3 - DRIVE, DROPBOX, OR SOUNDCLOUD, SET TO "ANYONE WITH THE LINK")</label>
+      <input type="url" id="songlink" name="Song file link" placeholder="https://" required>
+
+      <div class="check">
+        <input type="checkbox" id="agree" required>
+        <label for="agree" style="margin:0; letter-spacing:0; color:#d9d2f5; font-size:13px;">
+          This is my own original song. I own it, and I give 8BFR Radio
+          permission to play it for free.
+        </label>
+      </div>
+
+      <button type="submit">SEND MY SONG</button>
+    </form>
+  </div>
+
+  <div class="back"><a href="index.html">Back to the radio</a></div>
+
+  <footer>
+    <p>8BFR Radio plays clean independent music 24/7, free for listeners
+    and free for artists. Every song is played with the artist's permission.</p>
+  </footer>
+
+  <script>
+    if (window.location.search.indexOf('sent=1') !== -1) {
+      document.getElementById('sentBox').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
