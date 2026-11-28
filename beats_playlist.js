@@ -7,6 +7,12 @@ var TRACKS = [
   "dur": 163.9
  },
  {
+  "slug": "rock-rap-beat",
+  "title": "Rock / Rap Beat",
+  "artist": "8BFR",
+  "dur": 143.34
+ },
+ {
   "slug": "metal-beat",
   "title": "Metal Beat",
   "artist": "8BFR",
