@@ -68,6 +68,15 @@
     font-size: 14px;
   }
   .lists li img { width: 40px; height: 40px; border-radius: 6px; object-fit: cover; background: #241640; }
+  .switchLabel { width: 100%; max-width: 430px; margin-top: 22px; font-size: 15px; letter-spacing: 2px; color: #cdbcf5; font-weight: 700; }
+  .carousel { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; width: 100%; max-width: 430px; margin-top: 10px; padding: 2px 2px 12px; -webkit-overflow-scrolling: touch; }
+  .ccard { flex: 0 0 76%; scroll-snap-align: center; border-radius: 14px; overflow: hidden; border: 1px solid #33235c; background: #14101f; text-decoration: none; color: #f2f0fa; }
+  .ccard img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block; background: #241640; }
+  .ccard .cl { padding: 10px 12px 12px; }
+  .ccard .ct { font-size: 17px; font-weight: 800; }
+  .ccard .cs { font-size: 13px; color: #9d8fc7; margin-top: 2px; }
+  .ccard.here { border: 2px solid #a35cff; }
+  .cbadge { display: inline-block; background: #a35cff; color: #fff; font-size: 11px; font-weight: 800; letter-spacing: 1px; border-radius: 99px; padding: 2px 9px; margin-bottom: 6px; }
   footer { max-width: 430px; text-align: center; color: #9d8fc7; font-size: 13px; line-height: 1.55; margin-top: 26px; }
   footer .big { color: #e9e2ff; font-size: 15px; }
   footer a { color: #c77dff; }
@@ -98,9 +107,23 @@
   </div>
 
   <a class="submitBtn" href="submit.html" target="_blank" rel="noopener">SUBMIT YOUR MUSIC</a>
-  <a class="submitBtn" href="beats.html" target="_blank" rel="noopener" style="background:#12101d; border:1px solid #a35cff; box-shadow:none; font-size:16px;">BEATMAKER? HEAR THE BEATS PAGE</a>
-  <a class="submitBtn" href="https://8bfr.com" target="_blank" rel="noopener" style="background:#12101d; border:1px solid #a35cff; box-shadow:none; font-size:16px;">VISIT 8BFR.COM - THE MUSIC NETWORK</a>
-  <p class="hint" style="max-width:430px;">These open in a new tab on purpose, so the music never stops playing here.</p>
+
+  <div class="switchLabel">SWITCH - SWIPE THE CARDS</div>
+  <div class="carousel">
+    <div class="ccard here">
+      <img src="covers/station.jpg" alt="8BFR Radio">
+      <div class="cl"><span class="cbadge">YOU ARE HERE</span><div class="ct">8BFR Radio</div><div class="cs">Songs, live 24/7 with DJ Vanessa</div></div>
+    </div>
+    <a class="ccard" href="beats.html" target="_blank" rel="noopener">
+      <img src="covers/rock-beat.jpg" alt="8BFR Beats">
+      <div class="cl"><div class="ct">8BFR Beats</div><div class="cs">Beats from independent beatmakers, 24/7</div></div>
+    </a>
+    <a class="ccard" href="https://8bfr.com" target="_blank" rel="noopener">
+      <img src="covers/site.jpg" alt="8bfr.com">
+      <div class="cl"><div class="ct">8bfr.com</div><div class="cs">The music network - join free</div></div>
+    </a>
+  </div>
+  <p class="hint" style="max-width:430px;">Tap a photo to switch. It opens in a new tab on purpose, so the music never stops playing here.</p>
 
   <div class="lists">
     <div>
