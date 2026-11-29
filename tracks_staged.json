@@ -202,5 +202,11 @@
   "slug": "rock-rap-beat",
   "dur": 143.34,
   "cover_src": "cover_3000.jpg"
+ },
+ {
+  "title": "8B Raps",
+  "slug": "8b-raps",
+  "dur": 198.98,
+  "cover_src": "cover_3000_v3.jpg"
  }
 ]

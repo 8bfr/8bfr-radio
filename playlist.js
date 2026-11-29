@@ -155,6 +155,12 @@ var TRACKS = [
   "title": "Christmas Mom",
   "artist": "8BFR",
   "dur": 174.46
+ },
+ {
+  "slug": "8b-raps",
+  "title": "8B Raps",
+  "artist": "8BFR",
+  "dur": 198.98
  }
 ];
 var DROPS = [
