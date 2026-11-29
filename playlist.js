@@ -161,6 +161,12 @@ var TRACKS = [
   "title": "8B Raps",
   "artist": "8BFR",
   "dur": 198.98
+ },
+ {
+  "slug": "8b-shuffle",
+  "title": "8B Shuffle",
+  "artist": "8BFR",
+  "dur": 74.48
  }
 ];
 var DROPS = [
