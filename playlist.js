@@ -167,6 +167,78 @@ var TRACKS = [
   "title": "8B Shuffle",
   "artist": "8BFR",
   "dur": 74.48
+ },
+ {
+  "slug": "crooked-keys",
+  "title": "Crooked Keys",
+  "artist": "8BFR",
+  "dur": 81.6
+ },
+ {
+  "slug": "fruits-and-veggies",
+  "title": "Fruits and Veggies",
+  "artist": "8BFR",
+  "dur": 67.51
+ },
+ {
+  "slug": "tales-from-the-hood",
+  "title": "Tales From The Hood",
+  "artist": "8BFR",
+  "dur": 112.25
+ },
+ {
+  "slug": "unity",
+  "title": "Unity",
+  "artist": "8BFR",
+  "dur": 108.53
+ },
+ {
+  "slug": "tiktok-moves",
+  "title": "TikTok Moves",
+  "artist": "8BFR",
+  "dur": 113.56
+ },
+ {
+  "slug": "whispers-in-the-rain-remastered",
+  "title": "Whispers In The Rain [Remastered]",
+  "artist": "8BFR",
+  "dur": 159.29
+ },
+ {
+  "slug": "simp-queen",
+  "title": "Simp Queen",
+  "artist": "8BFR",
+  "dur": 128.0
+ },
+ {
+  "slug": "dj",
+  "title": "DJ",
+  "artist": "8BFR",
+  "dur": 174.65
+ },
+ {
+  "slug": "booty-jerk",
+  "title": "Booty Jerk",
+  "artist": "8BFR",
+  "dur": 119.54
+ },
+ {
+  "slug": "modern-day-cinderella-radio-edit",
+  "title": "Modern Day Cinderella [Radio Edit]",
+  "artist": "8BFR",
+  "dur": 131.91
+ },
+ {
+  "slug": "still-his-daughter-rap",
+  "title": "Still His Daughter [Rap Version]",
+  "artist": "8BFR",
+  "dur": 199.58
+ },
+ {
+  "slug": "dear-mom-remix",
+  "title": "Dear Mom [Remix]",
+  "artist": "8BFR",
+  "dur": 335.1
  }
 ];
 var DROPS = [
