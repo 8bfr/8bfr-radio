@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8BFR Podcast - Music News, Tips and Talk for Independent Artists</title>
+<meta name="description" content="The 8BFR Podcast on 8BFR Radio. Real music news, music tips and talk for independent artists. Episodes coming soon. Free to listen, no sign up.">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #0a0a12; color: #f2f0fa;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh; display: flex; flex-direction: column; align-items: center;
+    padding: 20px 14px 40px;
+  }
+  header { text-align: center; margin-bottom: 16px; }
+  .brand { font-size: 44px; font-weight: 900; letter-spacing: 2px; line-height: 1; }
+  .brand .fr { color: #a35cff; }
+  .dj { color: #cdbcf5; font-size: 17px; margin-top: 6px; letter-spacing: 1px; }
+  .live {
+    display: inline-flex; align-items: center; gap: 7px; margin-top: 10px;
+    border: 1px solid #a35cff; border-radius: 999px; padding: 4px 12px;
+    font-size: 13px; letter-spacing: 2px; color: #e9e2ff;
+  }
+  .dot { width: 9px; height: 9px; border-radius: 50%; background: #ff3b30; animation: pulse 1.6s infinite; }
+  @keyframes pulse { 0% { opacity: 1; } 50% { opacity: 0.35; } 100% { opacity: 1; } }
+  .card {
+    width: 100%; max-width: 430px; background: #14101f; border: 1px solid #33235c;
+    border-radius: 18px; padding: 18px; box-shadow: 0 0 42px rgba(138, 43, 226, 0.25);
+  }
+  #cover {
+    width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 12px;
+    border: 2px solid #a35cff; background: #241640;
+  }
+  .card h1 { font-size: 24px; font-weight: 800; margin-top: 14px; line-height: 1.2; }
+  .card p { color: #d9d2f5; font-size: 15px; line-height: 1.6; margin-top: 10px; }
+  .hint { color: #9d8fc7; font-size: 13px; text-align: center; margin-top: 12px; }
+  .submitBtn {
+    display: block; width: 100%; max-width: 430px; margin-top: 16px; text-align: center;
+    background: linear-gradient(145deg, #8a2be2, #5b1bb0); color: #fff; text-decoration: none;
+    font-size: 19px; font-weight: 900; letter-spacing: 1px; padding: 15px 10px;
+    border-radius: 12px; box-shadow: 0 6px 22px rgba(138, 43, 226, 0.45);
+  }
+  .lists { width: 100%; max-width: 430px; margin-top: 20px; display: grid; gap: 18px; }
+  .lists h2 { font-size: 15px; letter-spacing: 2px; color: #cdbcf5; margin-bottom: 8px; }
+  .lists ul { list-style: none; }
+  .lists li {
+    padding: 10px; background: #12101d; border: 1px solid #241a45; border-radius: 10px;
+    margin-bottom: 7px; font-size: 14px; line-height: 1.5;
+  }
+  .lists li .et { font-weight: 800; font-size: 15px; }
+  .lists li .ed { color: #9d8fc7; font-size: 12px; letter-spacing: 1px; margin-top: 2px; }
+  .lists li audio { width: 100%; margin-top: 8px; }
+  .switchLabel { width: 100%; max-width: 430px; margin-top: 22px; font-size: 15px; letter-spacing: 2px; color: #cdbcf5; font-weight: 700; }
+  .carousel { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; width: 100%; max-width: 430px; margin-top: 10px; padding: 2px 2px 12px; -webkit-overflow-scrolling: touch; }
+  .ccard { flex: 0 0 76%; scroll-snap-align: center; border-radius: 14px; overflow: hidden; border: 1px solid #33235c; background: #14101f; text-decoration: none; color: #f2f0fa; }
+  .ccard img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block; background: #241640; }
+  .ccard .cl { padding: 10px 12px 12px; }
+  .ccard .ct { font-size: 17px; font-weight: 800; }
+  .ccard .cs { font-size: 13px; color: #9d8fc7; margin-top: 2px; }
+  .ccard.here { border: 2px solid #a35cff; }
+  .cbadge { display: inline-block; background: #a35cff; color: #fff; font-size: 11px; font-weight: 800; letter-spacing: 1px; border-radius: 99px; padding: 2px 9px; margin-bottom: 6px; }
+  footer { max-width: 430px; text-align: center; color: #9d8fc7; font-size: 13px; line-height: 1.55; margin-top: 26px; }
+  footer .big { color: #e9e2ff; font-size: 15px; }
+  footer a { color: #c77dff; }
+</style>
+</head>
+<body>
+  <header>
+    <div class="brand">8B<span class="fr">FR</span> PODCAST</div>
+    <div class="dj">ON 8BFR RADIO - WITH DJ VANESSA</div>
+    <div class="live"><span class="dot"></span> EPISODES COMING SOON</div>
+  </header>
+
+  <div class="card">
+    <img id="cover" src="covers/dj.jpg" alt="DJ Vanessa, host of the 8BFR Podcast">
+    <h1>The 8BFR Podcast</h1>
+    <p>Real talk for independent artists: real music news, music tips, and
+    honest talk about making it on your own - no hype, no fake promises.</p>
+    <p>Episodes are on the way. When they land, they will play right here
+    on this page, free, no sign up. The only breaks are quick ones to
+    support 8BFR at 8bfr.com - the music network where independent
+    artists post their music, get on this radio, and connect.</p>
+  </div>
+
+  <a class="submitBtn" href="index.html" target="_blank" rel="noopener">LISTEN TO 8BFR RADIO</a>
+
+  <div class="lists">
+    <div>
+      <h2>EPISODES</h2>
+      <ul id="episodeList"></ul>
+    </div>
+  </div>
+
+  <div class="switchLabel">CHANNELS - SWIPE THE CARDS</div>
+  <div class="carousel">
+    <a class="ccard" href="index.html" target="_blank" rel="noopener">
+      <img src="covers/station.jpg" alt="8BFR Radio">
+      <div class="cl"><div class="ct">8BFR Radio</div><div class="cs">All genres mixed, live 24/7 with DJ Vanessa</div></div>
+    </a>
+    <a class="ccard" href="rap.html" target="_blank" rel="noopener">
+      <img src="covers/dynamite.jpg" alt="8BFR Radio Rap">
+      <div class="cl"><div class="ct">Rap</div><div class="cs">Clean rap, live 24/7</div></div>
+    </a>
+    <a class="ccard" href="country.html" target="_blank" rel="noopener">
+      <img src="covers/old-dirt-road.jpg" alt="8BFR Radio Country">
+      <div class="cl"><div class="ct">Country</div><div class="cs">Clean country - new channel, songs wanted</div></div>
+    </a>
+    <a class="ccard" href="metal.html" target="_blank" rel="noopener">
+      <img src="covers/metal-beat.jpg" alt="8BFR Radio Metal">
+      <div class="cl"><div class="ct">Metal</div><div class="cs">Clean metal - new channel, songs wanted</div></div>
+    </a>
+    <a class="ccard" href="rnb.html" target="_blank" rel="noopener">
+      <img src="covers/still-in-love.jpg" alt="8BFR Radio R and B Soul">
+      <div class="cl"><div class="ct">R&amp;B / Soul</div><div class="cs">Clean R&amp;B and soul - new channel, songs wanted</div></div>
+    </a>
+    <a class="ccard" href="pop.html" target="_blank" rel="noopener">
+      <img src="covers/8b-shuffle.jpg" alt="8BFR Radio Pop">
+      <div class="cl"><div class="ct">Pop</div><div class="cs">Clean pop - new channel, songs wanted</div></div>
+    </a>
+    <a class="ccard" href="beats.html" target="_blank" rel="noopener">
+      <img src="covers/rock-beat.jpg" alt="8BFR Beats">
+      <div class="cl"><div class="ct">8BFR Beats</div><div class="cs">Beats from independent beatmakers, 24/7</div></div>
+    </a>
+    <div class="ccard here">
+      <img src="covers/dj.jpg" alt="8BFR Podcast">
+      <div class="cl"><span class="cbadge">YOU ARE HERE</span><div class="ct">8BFR Podcast</div><div class="cs">Music news, tips and talk - episodes coming</div></div>
+    </div>
+    <a class="ccard" href="https://8bfr.com" target="_blank" rel="noopener">
+      <img src="covers/site.jpg" alt="8bfr.com">
+      <div class="cl"><div class="ct">8bfr.com</div><div class="cs">The music network - join free</div></div>
+    </a>
+  </div>
+  <p class="hint" style="max-width:430px;">Tap a photo to switch. It opens in a new tab on purpose, so the music never stops playing here.</p>
+
+  <footer>
+    <p class="big">Real music talk for independent artists.</p>
+    <p>Free to listen. No sign up, no account, no cost.</p>
+    <p style="margin-top:10px;">Make music? Join <a href="https://8bfr.com">8bfr.com</a> free and submit your clean songs to 8BFR Radio.</p>
+  </footer>
+
+  <script>
+    // Podcast episodes. Add one entry per episode as they are made:
+    // { title: "Episode 1 - ...", date: "Dec 2026", file: "audio/podcast/ep1.mp3" }
+    var EPISODES = [];
+    (function () {
+      var ul = document.getElementById('episodeList');
+      if (!EPISODES.length) {
+        var li = document.createElement('li');
+        li.textContent = 'No episodes yet - the first one is on its way. Check back soon.';
+        ul.appendChild(li);
+        return;
+      }
+      EPISODES.forEach(function (ep) {
+        var li = document.createElement('li');
+        var t = document.createElement('div');
+        t.className = 'et'; t.textContent = ep.title;
+        li.appendChild(t);
+        if (ep.date) {
+          var d = document.createElement('div');
+          d.className = 'ed'; d.textContent = ep.date;
+          li.appendChild(d);
+        }
+        var a = document.createElement('audio');
+        a.controls = true; a.preload = 'none'; a.src = ep.file;
+        li.appendChild(a);
+        ul.appendChild(li);
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>8BFR Radio Metal - Clean Metal, 24/7</title>
+<meta name="description" content="8BFR Radio Metal channel with DJ Vanessa. A brand new clean metal channel - submit your music and be the first to play. Free to listen, no sign up.">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #0a0a12; color: #f2f0fa;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh; display: flex; flex-direction: column; align-items: center;
+    padding: 20px 14px 40px;
+  }
+  header { text-align: center; margin-bottom: 16px; }
+  .brand { font-size: 44px; font-weight: 900; letter-spacing: 2px; line-height: 1; }
+  .brand .fr { color: #a35cff; }
+  .dj { color: #cdbcf5; font-size: 17px; margin-top: 6px; letter-spacing: 1px; }
+  .live {
+    display: inline-flex; align-items: center; gap: 7px; margin-top: 10px;
+    border: 1px solid #a35cff; border-radius: 999px; padding: 4px 12px;
+    font-size: 13px; letter-spacing: 2px; color: #e9e2ff;
+  }
+  .dot { width: 9px; height: 9px; border-radius: 50%; background: #ff3b30; animation: pulse 1.6s infinite; }
+  @keyframes pulse { 0% { opacity: 1; } 50% { opacity: 0.35; } 100% { opacity: 1; } }
+  .card {
+    width: 100%; max-width: 430px; background: #14101f; border: 1px solid #33235c;
+    border-radius: 18px; padding: 18px; box-shadow: 0 0 42px rgba(138, 43, 226, 0.25);
+  }
+  #cover {
+    width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 12px;
+    border: 2px solid #a35cff; background: #241640;
+  }
+  #trackTag { color: #a35cff; font-size: 12px; letter-spacing: 3px; margin-top: 14px; }
+  #trackTitle { font-size: 26px; font-weight: 800; margin-top: 4px; line-height: 1.15; }
+  #trackArtist { color: #cdbcf5; font-size: 17px; margin-top: 3px; }
+  .progress { height: 8px; background: #2a2145; border-radius: 99px; margin-top: 16px; overflow: hidden; }
+  #progFill { height: 100%; width: 0%; background: linear-gradient(90deg, #7b2ff7, #c77dff); }
+  #timeLabel { color: #9d8fc7; font-size: 13px; margin-top: 6px; text-align: right; }
+  .controls { display: flex; align-items: center; gap: 16px; margin-top: 14px; }
+  #playBtn {
+    height: 64px; padding: 0 30px; border-radius: 999px; border: none; cursor: pointer;
+    background: linear-gradient(145deg, #8a2be2, #5b1bb0); color: #fff;
+    font-size: 19px; font-weight: 900; letter-spacing: 1px; flex: 0 0 auto;
+    box-shadow: 0 6px 22px rgba(138, 43, 226, 0.55);
+  }
+  #playBtn:active { transform: scale(0.96); }
+  .volWrap { flex: 1; }
+  .volWrap label { font-size: 12px; color: #9d8fc7; letter-spacing: 1px; display: block; margin-bottom: 5px; }
+  #volume { width: 100%; accent-color: #a35cff; }
+  .hint { color: #9d8fc7; font-size: 13px; text-align: center; margin-top: 12px; }
+  .submitBtn {
+    display: block; width: 100%; max-width: 430px; margin-top: 16px; text-align: center;
+    background: linear-gradient(145deg, #8a2be2, #5b1bb0); color: #fff; text-decoration: none;
+    font-size: 19px; font-weight: 900; letter-spacing: 1px; padding: 15px 10px;
+    border-radius: 12px; box-shadow: 0 6px 22px rgba(138, 43, 226, 0.45);
+  }
+  .switchLabel { width: 100%; max-width: 430px; margin-top: 22px; font-size: 15px; letter-spacing: 2px; color: #cdbcf5; font-weight: 700; }
+  .carousel { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; width: 100%; max-width: 430px; margin-top: 10px; padding: 2px 2px 12px; -webkit-overflow-scrolling: touch; }
+  .ccard { flex: 0 0 76%; scroll-snap-align: center; border-radius: 14px; overflow: hidden; border: 1px solid #33235c; background: #14101f; text-decoration: none; color: #f2f0fa; }
+  .ccard img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block; background: #241640; }
+  .ccard .cl { padding: 10px 12px 12px; }
+  .ccard .ct { font-size: 17px; font-weight: 800; }
+  .ccard .cs { font-size: 13px; color: #9d8fc7; margin-top: 2px; }
+  .ccard.here { border: 2px solid #a35cff; }
+  .cbadge { display: inline-block; background: #a35cff; color: #fff; font-size: 11px; font-weight: 800; letter-spacing: 1px; border-radius: 99px; padding: 2px 9px; margin-bottom: 6px; }
+  footer { max-width: 430px; text-align: center; color: #9d8fc7; font-size: 13px; line-height: 1.55; margin-top: 26px; }
+  footer .big { color: #e9e2ff; font-size: 15px; }
+  footer a { color: #c77dff; }
+</style>
+</head>
+<body>
+  <header>
+    <div class="brand">8B<span class="fr">FR</span> RADIO</div>
+    <div class="dj">METAL CHANNEL - WITH DJ VANESSA</div>
+    <div class="live"><span class="dot"></span> NEW CHANNEL - NOW TAKING SONGS</div>
+  </header>
+
+  <div class="card">
+    <img id="cover" src="covers/station.jpg" alt="8BFR Radio Metal">
+    <div id="trackTag">NEW CHANNEL</div>
+    <div id="trackTitle">No songs here yet</div>
+    <div id="trackArtist">8BFR Radio Metal is waiting for its first song</div>
+    <div class="progress"><div id="progFill"></div></div>
+    <div id="timeLabel">0:00 / 0:00</div>
+    <div class="controls">
+      <button id="playBtn" aria-label="Listen live">LISTEN LIVE</button>
+      <div class="volWrap">
+        <label for="volume">VOLUME</label>
+        <input id="volume" type="range" min="0" max="1" step="0.01" value="0.9">
+      </div>
+    </div>
+    <div class="hint" id="genreHint">This channel just opened, so there is nothing playing yet. The first clean metal songs that come in and pass DJ Vanessa's check will play here live, 24/7, for everybody at the same time - just like the main station.</div>
+  </div>
+
+  <a class="submitBtn" href="submit.html?genre=Metal" target="_blank" rel="noopener">SUBMIT YOUR MUSIC TO THIS CHANNEL</a>
+
+  <div class="switchLabel">CHANNELS - SWIPE THE CARDS</div>
+  <div class="carousel">
+    <a class="ccard" href="index.html" target="_blank" rel="noopener">
+      <img src="covers/station.jpg" alt="8BFR 8BFR Radio">
+      <div class="cl"><div class="ct">8BFR Radio</div><div class="cs">All genres mixed, live 24/7 with DJ Vanessa</div></div>
+    </a>
+    <a class="ccard" href="rap.html" target="_blank" rel="noopener">
+      <img src="covers/dynamite.jpg" alt="8BFR Rap">
+      <div class="cl"><div class="ct">Rap</div><div class="cs">Clean rap, live 24/7</div></div>
+    </a>
+    <a class="ccard" href="country.html" target="_blank" rel="noopener">
+      <img src="covers/old-dirt-road.jpg" alt="8BFR Country">
+      <div class="cl"><div class="ct">Country</div><div class="cs">Clean country - new channel, songs wanted</div></div>
+    </a>
+    <div class="ccard here">
+      <img src="covers/metal-beat.jpg" alt="8BFR Metal">
+      <div class="cl"><span class="cbadge">YOU ARE HERE</span><div class="ct">Metal</div><div class="cs">Clean metal - new channel, songs wanted</div></div>
+    </div>
+    <a class="ccard" href="rnb.html" target="_blank" rel="noopener">
+      <img src="covers/still-in-love.jpg" alt="8BFR RandB / Soul">
+      <div class="cl"><div class="ct">R&amp;B / Soul</div><div class="cs">Clean R&amp;B and soul - new channel, songs wanted</div></div>
+    </a>
+    <a class="ccard" href="pop.html" target="_blank" rel="noopener">
+      <img src="covers/8b-shuffle.jpg" alt="8BFR Pop">
+      <div class="cl"><div class="ct">Pop</div><div class="cs">Clean pop - new channel, songs wanted</div></div>
+    </a>
+    <a class="ccard" href="beats.html" target="_blank" rel="noopener">
+      <img src="covers/rock-beat.jpg" alt="8BFR 8BFR Beats">
+      <div class="cl"><div class="ct">8BFR Beats</div><div class="cs">Beats from independent beatmakers, 24/7</div></div>
+    </a>
+    <a class="ccard" href="podcast.html" target="_blank" rel="noopener">
+      <img src="covers/dj.jpg" alt="8BFR 8BFR Podcast">
+      <div class="cl"><div class="ct">8BFR Podcast</div><div class="cs">Music news, tips and talk - episodes coming</div></div>
+    </a>
+    <a class="ccard" href="https://8bfr.com" target="_blank" rel="noopener">
+      <img src="covers/site.jpg" alt="8BFR 8bfr.com">
+      <div class="cl"><div class="ct">8bfr.com</div><div class="cs">The music network - join free</div></div>
+    </a>
+  </div>
+  <p class="hint" style="max-width:430px;">Tap a photo to switch. It opens in a new tab on purpose, so the music never stops playing here.</p>
+
+  <footer>
+    <p class="big">Clean metal belongs here - help us fill this channel.</p>
+    <p>Free to listen. No sign up, no account, no cost.</p>
+    <p style="margin-top:10px;">Independent artist with clean metal songs? Join <a href="https://8bfr.com">8bfr.com</a> and submit your music. Every song is checked before it plays, and every song plays with the artist's permission.</p>
+  </footer>
+
+  <script>
+    document.getElementById('playBtn').addEventListener('click', function () {
+      document.getElementById('genreHint').textContent =
+        'Nothing to play yet - this channel is waiting for its first song. ' +
+        'Tap SUBMIT YOUR MUSIC TO THIS CHANNEL and yours could be the first one on it.';
+    });
+  </script>
+</body>
+</html>

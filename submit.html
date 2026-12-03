@@ -26,7 +26,7 @@
   .rules li { margin-left: 18px; margin-bottom: 5px; }
   .how { font-size: 13px; line-height: 1.6; color: #9d8fc7; margin: 12px 0 4px; }
   label { display: block; font-size: 13px; letter-spacing: 1px; color: #cdbcf5; margin: 14px 0 5px; }
-  input[type="text"], input[type="url"] {
+  input[type="text"], input[type="url"], select {
     width: 100%; padding: 11px; border-radius: 9px; border: 1px solid #33235c;
     background: #0e0b18; color: #fff; font-size: 15px;
   }
@@ -91,6 +91,18 @@
       <label for="title">SONG TITLE</label>
       <input type="text" id="title" name="Song title" required>
 
+      <label for="genre">GENRE - PICK YOUR CHANNEL</label>
+      <select id="genre" name="Genre" required>
+        <option value="">Choose your genre...</option>
+        <option value="Rap">Rap</option>
+        <option value="Country">Country</option>
+        <option value="Metal">Metal</option>
+        <option value="R&amp;B / Soul">R&amp;B / Soul</option>
+        <option value="Pop">Pop</option>
+        <option value="Beats">Beats</option>
+        <option value="Other">Other</option>
+      </select>
+
       <label for="songlink">SONG FILE LINK (MP3 - DRIVE, DROPBOX, OR SOUNDCLOUD, SET TO "ANYONE WITH THE LINK")</label>
       <input type="url" id="songlink" name="Song file link" placeholder="https://" required>
 
@@ -117,6 +129,15 @@
     if (window.location.search.indexOf('sent=1') !== -1) {
       document.getElementById('sentBox').style.display = 'block';
     }
+    // Channel pages link here with ?genre=Rap etc. - preselect the picker.
+    (function () {
+      var m = window.location.search.match(/[?&]genre=([A-Za-z]+)/);
+      if (!m) return;
+      var map = { Rap: 'Rap', Country: 'Country', Metal: 'Metal',
+                  RnB: 'R&B / Soul', Pop: 'Pop', Beats: 'Beats' };
+      var sel = document.getElementById('genre');
+      if (map[m[1]] && sel) sel.value = map[m[1]];
+    })();
   </script>
 </body>
 </html>
