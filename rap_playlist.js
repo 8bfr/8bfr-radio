@@ -240,6 +240,12 @@ var TRACKS = [
   "title": "Dear Mom [Remix]",
   "artist": "8BFR",
   "dur": 335.1
+ },
+ {
+  "slug": "explode",
+  "title": "Explode",
+  "artist": "8BFR",
+  "dur": 133.73
  }
 ];
 var DROPS = [
