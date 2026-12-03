@@ -69,18 +69,18 @@
   <header>
     <div class="brand">8B<span class="fr">FR</span> PODCAST</div>
     <div class="dj">ON 8BFR RADIO - WITH DJ VANESSA</div>
-    <div class="live"><span class="dot"></span> EPISODES COMING SOON</div>
+    <div class="live"><span class="dot"></span> EPISODE 1 IS LIVE</div>
   </header>
 
   <div class="card">
     <img id="cover" src="covers/dj.jpg" alt="DJ Vanessa, host of the 8BFR Podcast">
-    <h1>The 8BFR Podcast</h1>
+    <h1>8bfr Music Podcast</h1>
     <p>Real talk for independent artists: real music news, music tips, and
     honest talk about making it on your own - no hype, no fake promises.</p>
-    <p>Episodes are on the way. When they land, they will play right here
-    on this page, free, no sign up. The only breaks are quick ones to
-    support 8BFR at 8bfr.com - the music network where independent
-    artists post their music, get on this radio, and connect.</p>
+    <p>Episode 1 is here - press play below. Free, no sign up. The only
+    breaks are quick ones to support 8BFR at 8bfr.com - the music network
+    where independent artists post their music, get on this radio, and
+    connect.</p>
   </div>
 
   <a class="submitBtn" href="index.html" target="_blank" rel="noopener">LISTEN TO 8BFR RADIO</a>
@@ -142,7 +142,9 @@
   <script>
     // Podcast episodes. Add one entry per episode as they are made:
     // { title: "Episode 1 - ...", date: "Dec 2026", file: "audio/podcast/ep1.mp3" }
-    var EPISODES = [];
+    var EPISODES = [
+      { title: "Episode 1 - TIDAL Bans Fully AI Songs, Spotify Wrapped 2026, and a Door Into China", date: "Dec 3, 2026", file: "podcast_episode_01.mp3" }
+    ];
     (function () {
       var ul = document.getElementById('episodeList');
       if (!EPISODES.length) {
