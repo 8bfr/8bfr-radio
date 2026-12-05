@@ -246,6 +246,12 @@ var TRACKS = [
   "title": "Explode",
   "artist": "8BFR",
   "dur": 133.73
+ },
+ {
+  "slug": "players-go-crazy",
+  "title": "Players Go Crazy",
+  "artist": "8BFR",
+  "dur": 193.48
  }
 ];
 var DROPS = [
