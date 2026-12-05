@@ -158,6 +158,54 @@ var TRACKS = [
   "dur": 174.46
  },
  {
+  "slug": "rock-beat",
+  "title": "Rock Beat",
+  "artist": "8BFR",
+  "dur": 163.9
+ },
+ {
+  "slug": "metal-beat",
+  "title": "Metal Beat",
+  "artist": "8BFR",
+  "dur": 171.79
+ },
+ {
+  "slug": "shaolin-monk",
+  "title": "Shaolin Monk",
+  "artist": "8BFR",
+  "dur": 300.0
+ },
+ {
+  "slug": "monk-style",
+  "title": "Monk Style",
+  "artist": "8BFR",
+  "dur": 123.14
+ },
+ {
+  "slug": "8b-style",
+  "title": "8B Style",
+  "artist": "8BFR",
+  "dur": 141.18
+ },
+ {
+  "slug": "tuff",
+  "title": "Tuff",
+  "artist": "8BFR",
+  "dur": 85.8
+ },
+ {
+  "slug": "psycho-ohio-beat",
+  "title": "Psycho Ohio Beat",
+  "artist": "8BFR",
+  "dur": 40.72
+ },
+ {
+  "slug": "rock-rap-beat",
+  "title": "Rock / Rap Beat",
+  "artist": "8BFR",
+  "dur": 143.34
+ },
+ {
   "slug": "8b-raps",
   "title": "8B Raps",
   "artist": "8BFR",
@@ -252,6 +300,12 @@ var TRACKS = [
   "title": "Players Go Crazy",
   "artist": "8BFR",
   "dur": 193.48
+ },
+ {
+  "slug": "8b-the-og",
+  "title": "8B The OG",
+  "artist": "8BFR",
+  "dur": 73.17
  }
 ];
 var DROPS = [
