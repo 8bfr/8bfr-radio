@@ -256,5 +256,19 @@
   "slug": "8b-the-og",
   "dur": 73.17,
   "cover_src": "8B_The_OG_cover_3000.jpg"
+ },
+ {
+  "title": "Great Expectations",
+  "slug": "great-expectations",
+  "dur": 166.93,
+  "cover_src": "1796616597531.jpg",
+  "artist": "Lyrics by DMC"
+ },
+ {
+  "title": "Christmas Wish",
+  "slug": "christmas-wish",
+  "dur": 213.21,
+  "cover_src": "1796616663057.jpg",
+  "artist": "Lyrics by DMC"
  }
 ]

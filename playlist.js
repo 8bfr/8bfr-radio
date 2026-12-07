@@ -257,6 +257,18 @@ var TRACKS = [
   "title": "8B The OG",
   "artist": "8BFR",
   "dur": 73.17
+ },
+ {
+  "slug": "great-expectations",
+  "title": "Great Expectations",
+  "artist": "Lyrics by DMC",
+  "dur": 166.93
+ },
+ {
+  "slug": "christmas-wish",
+  "title": "Christmas Wish",
+  "artist": "Lyrics by DMC",
+  "dur": 213.21
  }
 ];
 var DROPS = [
